@@ -1,0 +1,6 @@
+# Optional proxies that you are authorized to use.
+# Supported formats:
+# host:port
+# host:port:username:password
+proxy.example.invalid:8080
+proxy.example.invalid:8443:example-user:example-password

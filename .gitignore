@@ -1,0 +1,74 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+proxies.txt
+proxies.*.txt
+!proxies.example.txt
+*.pem
+*.key
+*.p12
+
+# Collected data, state, logs, and protection artifacts
+output/
+outputs/
+input/
+tmp/
+.artifact-verify/
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+*.jsonl
+*.ndjson
+*.csv
+*.xlsx
+
+# Browser state and captured pages
+firefox_profile/
+*-profile/
+cookies*.json
+session*.json
+*.html
+*.htm
+*_files/
+*.har
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Python and JavaScript
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+node_modules/
+
+# Local tooling
+.vscode/
+.idea/
+*.code-workspace
+*.cmd
+*.bat
+safe_ramp.json
+*.lock
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Research/download helpers outside the portfolio scope
+frenkit_catalog_import.py
+frenkit_pdf_extract.py
+probe_static_pdf.py
+build_xlsx.mjs
